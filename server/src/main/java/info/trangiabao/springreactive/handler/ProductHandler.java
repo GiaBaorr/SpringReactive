@@ -22,7 +22,7 @@ public class ProductHandler {
             ServerResponse
                 .ok()
                 .contentType(MediaType.TEXT_EVENT_STREAM)
-                .body(productService.getAllProducts(), Product.class);
+                .body(productService.getAll(), Product.class);
     }
 
 

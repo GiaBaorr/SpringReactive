@@ -30,10 +30,11 @@ public class ProductService {
         var p1 = new Product();
         p1.setName("Product 1");
         var p2 = new Product();
-        p2.setName("Product 2");
+        var p3 = new Product();
+        p3.setName("Product 2");
 
         return Flux
-            .fromStream(Stream.of(p1, p2))
+            .fromStream(Stream.of(p1, p2, p3))
             .delayElements(Duration.ofSeconds(2));
     }
 }
