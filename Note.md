@@ -7,3 +7,7 @@ Common note
 Reactive
 - Flux<T> extends CorePublisher<T> extends Publisher<T>
 - Publisher is something to create events
+
+Stream vs Flux
+Flux give data when subscriber request
+Stream give by itself
